@@ -1,0 +1,12 @@
+
+Date,Product,Category,City,Quantity,Sales,Profit
+2026-01-01,Laptop,Electronics,Kolkata,2,100000,16000
+2026-01-02,Mobile,Electronics,Delhi,3,60000,9000
+2026-01-03,Chair,Furniture,Mumbai,5,25000,5000
+2026-01-04,Table,Furniture,Kolkata,2,30000,6000
+2026-01-05,Shirt,Clothing,Delhi,10,10000,2000
+2026-01-06,Laptop,Electronics,Mumbai,1,50000,8000
+2026-01-07,Mobile,Electronics,Kolkata,4,80000,12000
+2026-01-08,Shirt,Clothing,Mumbai,8,8000,1600
+2026-01-09,Chair,Furniture,Delhi,3,15000,3000
+2026-01-10,Table,Furniture,Kolkata,4,60000,12000
